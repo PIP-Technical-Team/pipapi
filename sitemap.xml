@@ -1,183 +1,169 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/404.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/CONTRIBUTING.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/LICENSE-text.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/LICENSE.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/PULL_REQUEST_TEMPLATE.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/authors.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/index.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/news/index.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/add_dist_stats.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/citation_from_version.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/clear_cache.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/create_countries_vctr.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/create_lkups.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/create_versioned_lkups.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/create_vintage_pattern_call.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/empty_response.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/extract_identity.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/extract_ppp_date.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/extract_release_date.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/fg_assign_nas_values_to_dup_cols.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/fg_pip.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/fg_remove_duplicates.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/fg_standardize_cache_id.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/fillin_list.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/filter_lkup.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/get_aux_table.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/get_param_values.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/get_pip_version.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/get_svy_data.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ifel_isnull.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/index.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/is_empty.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/pip.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/pip_aggregate.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/pip_grp.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/pip_grp_logic.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/pipe.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/reporting_level_list.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/return_correct_version.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/rg_pip.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/select_country.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/select_reporting_level.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/select_years.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/start_api.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/subset_ctry_years.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/subset_lkup.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_charts.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_charts_single.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_download.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_download_single.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_key_indicators.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_key_indicators_single.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_poverty_charts.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_hp_countries.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_hp_stacked.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_pc_charts.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_pc_regional.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/ui_svy_meta.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/valid_years.html</loc>
-  </url>
-  <url>
-    <loc>https://pip-technical-team.github.io/pipapi/reference/version_dataframe.html</loc>
-  </url>
+<urlset xmlns = 'http://www.sitemaps.org/schemas/sitemap/0.9'>
+<url><loc>https://pip-technical-team.github.io/pipapi/404.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/CONTRIBUTING.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/LICENSE-text.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/LICENSE.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/PULL_REQUEST_TEMPLATE.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/articles/debug-caching.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/articles/duckdb-caching.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/articles/index.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/articles/new-endpoints.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/authors.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/compound-gpid.context.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/compound-gpid.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/compound-gpid.local.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/index.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/news/index.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/old_vs_new_lineup_schema_analysis.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_agg_medians.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_attributes_as_columns_multi.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_attributes_as_columns_vectorized.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_dist_stats.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_dist_stats_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_distribution_type.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_pg.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_spl.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/add_vars_out_of_pipeline.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/assert_lkup_field.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/assign_serializer.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/assign_stat.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/available_versions.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/blocked_aux_tables.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/build_pair_dict.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/build_vintage_pattern.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/cache_v2_bootstrap_intermediate.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/cache_v2_configure.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/cache_v2_configure_from_disk.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/cache_v2_priority_dependencies.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/cache_v2_priority_request.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/cache_v2_release_contract.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/cache_v2_validate_intermediate.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/censor_stats.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/change_grouped_stats_to_csv.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/citation_from_version.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/clear_cache.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/compute_fgt.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/compute_fgt_dt.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/compute_fgt_dt_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/create_countries_vctr.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/create_etag_header.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/create_full_list.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/create_lkups.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/create_return_cols.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/create_versioned_lkups.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/create_vintage_pattern_call.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/decode_pairs.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/dot-check_group_by.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/empty_response.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/empty_response_cp_poverty.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/empty_response_fg.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/empty_response_fg_add.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/empty_response_grp.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/encode_pairs.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/escape_vintage_regex.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/estimate_type_ctr_lnp.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/estimate_type_var.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/extract_identity.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/extract_ppp_date.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/extract_release_date.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_assign_nas_values_to_dup_cols.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_assign_nas_values_to_dup_cols_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_pip.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_pip_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_remove_duplicates.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_remove_duplicates_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_standardize_cache_id.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fg_standardize_cache_id_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fgt_cumsum.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/fillin_list.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/filter_lkup.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/filter_md.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/format_lfst.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_additional_indicators.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_additional_indicators_grp.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_aux_table.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_aux_table_ui.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_caller_names.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_country_code_subset.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_ctr_alt_agg.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_from_pipapienv.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_grp_to_compute.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_impl_ctrs.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_md_vars.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_mean_median.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_metaregion_table.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_param_values.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_pg_table.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_pip_version.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_pipapienv.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_spr_table.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_svy_data.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_total_pop.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_user_alt_gt.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_user_x_code.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/get_valid_aux_long_format_tables.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ifel_isnull.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/index.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/infer_poverty_line.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/is_empty.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/is_forked.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/lkup.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/lkup_filter.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/load_data_list.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/load_data_list_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/load_inter_cache.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/load_list_refy.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/memo_norm.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/normalize_args.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_agg.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_aggregate.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_aggregate_by.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_grp.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_lineups_format_output.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_new_lineups.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pip_old_lineups.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pipapi-package.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/pipgd_lorenz_curve.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/process_dt.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/read_pairing_vintages.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/reporting_level_list.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/reset_blocked_aux_tables.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/resolve_openapi_parameter_refs.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/return_correct_version.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/return_if_exists.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/rg_pip.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/rg_pip_old.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/safe_endpoint.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/select_country.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/select_off_alt_agg.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/select_reporting_level.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/select_user_aggs.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/select_years.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/set_in_pipapienv.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/start_api.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/subset_ctry_years.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/subset_lkup.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_charts.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_download.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_key_indicators.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_cp_poverty_charts.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_hp_countries.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_hp_stacked.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_pc_charts.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_pc_regional.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_svy_meta.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/ui_version_id.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/unnest_dt_longer.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/update_master_file.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/update_pair_dict.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/use_new_lineup_version.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/valid_years.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/validate_input_grouped_stats.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/validate_lkup.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/version_dataframe.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/with_req_timeout.html</loc></url>
+<url><loc>https://pip-technical-team.github.io/pipapi/reference/wld_lineup_year.html</loc></url>
 </urlset>
+

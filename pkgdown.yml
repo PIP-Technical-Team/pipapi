@@ -1,9 +1,11 @@
-pandoc: 2.7.3
-pkgdown: 2.0.6
+pandoc: 3.8.3
+pkgdown: 2.2.1
 pkgdown_sha: ~
-articles: {}
-last_built: 2022-09-16T13:51Z
+articles:
+  debug-caching: debug-caching.html
+  duckdb-caching: duckdb-caching.html
+  new-endpoints: new-endpoints.html
+last_built: 2026-12-09T02:10Z
 urls:
   reference: https://pip-technical-team.github.io/pipapi/reference
   article: https://pip-technical-team.github.io/pipapi/articles
-
