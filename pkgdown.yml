@@ -5,7 +5,7 @@ articles:
   debug-caching: debug-caching.html
   duckdb-caching: duckdb-caching.html
   new-endpoints: new-endpoints.html
-last_built: 2026-12-09T15:27Z
+last_built: 2026-12-09T20:50Z
 urls:
   reference: https://pip-technical-team.github.io/pipapi/reference
   article: https://pip-technical-team.github.io/pipapi/articles
