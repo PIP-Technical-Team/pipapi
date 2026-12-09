@@ -1,26 +1,29 @@
 Package: pipapi
 Title: API for the Poverty and Inequality Platform
 Version: 1.5.15
-Authors@R: 
-    c(person(given = "Tony",
-            family = "Fujs",
-            role = c("aut"),
-            email = "tfujs@worldbank.org"),
-     person(given = "Aleksander",
-            family = "Eilertsen",
-            role = "aut",
-            email = "aeilertsen@worldbank.org"),
-      person(given = "R.Andrés",
-            family = "Castañeda",
-            role = c("aut", "cre"),
-            email = "acastanedaa@worldbank.org"),
-     person(given = "Ronak",
-            family = "Shah",
-            role =  "aut",
-            email = "rshah11@worldbank.org"),
-     person(given = "World Bank",
-            role = "cph")
-     )
+Authors@R: c(
+    person(given = "Tony",
+           family = "Fujs",
+           role = c("aut"),
+           email = "tfujs@worldbank.org"),
+    person(given = "Aleksander",
+           family = "Eilertsen",
+           role = "aut",
+           email = "aeilertsen@worldbank.org"),
+    person(given = "R.Andrés",
+           family = "Castañeda",
+           role = c("aut", "cre"),
+           email = "acastanedaa@worldbank.org"),
+    person(given = "Ronak",
+           family = "Shah",
+           role =  "aut",
+           email = "rshah11@worldbank.org"),
+    person("Zander", "Prinsloo", role = "aut"),
+    person("Rossana", "Tatulli", role = "ctb"),
+    person("Giorgia", "Cecchinato", role = "ctb"),
+    person(given = "World Bank",
+           role = "cph")
+    )
 Description: Provides a high level API to the computations and methods 
     that power the Poverty and Inequality Platform (PIP).
 License: MIT + file LICENSE
