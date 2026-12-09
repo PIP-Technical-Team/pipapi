@@ -24,7 +24,7 @@ navbar:
     - github
   components:
     ecosystem:
-      text: PIP ecosystem
+      text: MetaPIP · Ecosystem
       href: https://pip-technical-team.github.io/metapip/
 reference:
 - title: Poverty and distribution estimates
