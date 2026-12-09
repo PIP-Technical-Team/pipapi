@@ -1,1 +1,131 @@
-url: https://pip-technical-team.github.io/pipapi
+url: https://pip-technical-team.github.io/pipapi/
+template:
+  bootstrap: 5
+  bslib:
+    primary: '#075675'
+    navbar-bg: '#102a43'
+home:
+  title: Work with the computations behind the PIP API
+  description: Run high-level PIP computations in R with authorized source data, or navigate the
+    backend’s endpoints and caching guides.
+navbar:
+  light_switch: false
+  bg: dark
+  type: dark
+  structure:
+    left:
+    - intro
+    - reference
+    - articles
+    - news
+    - ecosystem
+    right:
+    - search
+    - github
+  components:
+    ecosystem:
+      text: PIP ecosystem
+      href: https://pip-technical-team.github.io/metapip/
+reference:
+- title: Poverty and distribution estimates
+  contents:
+  - fg_assign_nas_values_to_dup_cols_old
+  - fg_remove_duplicates_old
+  - fg_standardize_cache_id_old
+  - pip
+  - pip_aggregate
+  - pip_grp
+  - pip_new_lineups
+  - pip_old
+  - pip_old_lineups
+- title: Cache and lookup tables
+  contents:
+  - cache_v2_bootstrap_intermediate
+  - cache_v2_configure
+  - cache_v2_configure_from_disk
+  - cache_v2_priority_dependencies
+  - cache_v2_priority_request
+  - cache_v2_release_contract
+  - cache_v2_validate_intermediate
+  - create_versioned_lkups
+  - lkup
+  - load_inter_cache
+- title: Vintages and pairing
+  contents:
+  - build_vintage_pattern
+  - citation_from_version
+  - create_vintage_pattern_call
+  - get_pip_version
+  - read_pairing_vintages
+  - return_correct_version
+  - ui_version_id
+  - use_new_lineup_version
+  - version_dataframe
+- title: Endpoints and parameters
+  contents:
+  - get_param_values
+  - resolve_openapi_parameter_refs
+  - safe_endpoint
+- title: Other functions and data
+  contents:
+  - add_attributes_as_columns_multi
+  - add_attributes_as_columns_vectorized
+  - add_dist_stats
+  - add_dist_stats_old
+  - assign_serializer
+  - assign_stat
+  - blocked_aux_tables
+  - change_grouped_stats_to_csv
+  - create_countries_vctr
+  - create_etag_header
+  - create_return_cols
+  - empty_response
+  - empty_response_cp_poverty
+  - empty_response_fg
+  - empty_response_fg_add
+  - empty_response_grp
+  - extract_identity
+  - extract_ppp_date
+  - extract_release_date
+  - fillin_list
+  - filter_md
+  - get_aux_table
+  - get_aux_table_ui
+  - get_caller_names
+  - get_country_code_subset
+  - get_ctr_alt_agg
+  - get_from_pipapienv
+  - get_grp_to_compute
+  - get_impl_ctrs
+  - get_md_vars
+  - get_pipapienv
+  - get_user_alt_gt
+  - get_user_x_code
+  - get_valid_aux_long_format_tables
+  - is_empty
+  - is_forked
+  - memo_norm
+  - normalize_args
+  - pipgd_lorenz_curve
+  - reporting_level_list
+  - reset_blocked_aux_tables
+  - return_if_exists
+  - select_off_alt_agg
+  - select_reporting_level
+  - select_user_aggs
+  - set_in_pipapienv
+  - start_api
+  - ui_cp_charts
+  - ui_cp_download
+  - ui_cp_key_indicators
+  - ui_hp_countries
+  - ui_hp_stacked
+  - ui_pc_charts
+  - ui_pc_regional
+  - ui_svy_meta
+  - unnest_dt_longer
+  - update_master_file
+  - valid_years
+  - validate_input_grouped_stats
+  - with_req_timeout
+  - wld_lineup_year
