@@ -16,3 +16,5 @@ TEMP/
 CONTRIBUTING.md
 ^doc$
 ^Meta$
+^AGENTS\.md$
+^CLAUDE\.md$
